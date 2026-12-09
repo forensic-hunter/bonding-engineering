@@ -2,8 +2,7 @@
 
 ## Bonding Engineering: An Adaptive Harness Architecture for General-Purpose Agents across Heterogeneous Large Language Models
 
-**作者**：取证猎人（HUNTER取证）
-**版本**：v2.0 · 2026 年 12 月
+**作者**：取证猎人（HUNTER取证）、**发布日期**：2026年12月10日
 
 ---
 
